@@ -14,7 +14,7 @@ accuracy within the same run (**ESO**, patience 10), the final epoch (**NO**), t
 cohort (ACC, ESOval, ESOdyn). The nine feature outputs form a structured draft that is compared feature by feature with the
 report labels or with a blinded expert majority.
 
-Version 2.1.1 accompanies the revised article; see `CHANGELOG.md`. In the article the training run whose checkpoints were evaluated is called the **original run**; file and variable names in this repository keep the earlier term *deployed*.
+Version 2.1.2 accompanies the revised article; see `CHANGELOG.md`. In the article the training run whose checkpoints were evaluated is called the **original run**; file and variable names in this repository keep the earlier term *deployed*.
 
 ## Repository layout
 
@@ -45,7 +45,7 @@ tests/                      unit tests for the analysis modules
 
 ## Data
 
-The dataset is on figshare: https://doi.org/10.6084/m9.figshare.29222042 (version 3; file dictionary in its `README_data.md`). Version 3 replaced all earlier files: images were re-processed for de-identification, and every development-hospital patient is identified by a random study pseudonym (`case_` + 16 hexadecimal characters) in image folders and data files; the column name `App_No` is kept for compatibility but no longer holds the hospital request number.
+The dataset is on figshare: https://doi.org/10.6084/m9.figshare.35443162 (file dictionary in its `README_data.md`). This record replaces the earlier record (10.6084/m9.figshare.29222042), which is no longer publicly available: images were re-processed for de-identification, and every development-hospital patient is identified by a random study pseudonym (`case_` + 16 hexadecimal characters) in image folders and data files; the column name `App_No` is kept for compatibility but no longer holds the hospital request number.
 
 | Content | Where |
 |---|---|

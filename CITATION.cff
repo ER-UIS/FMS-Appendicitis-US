@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the accompanying article and this repository."
 title: "FMS-Appendicitis-US: code for a human-in-the-loop assistant that drafts appendiceal ultrasound feature reports"
-version: 2.1.1
-date-released: 2026-12-19
+version: 2.1.2
+date-released: 2026-12-20
 license: MIT
 repository-code: "https://github.com/ER-UIS/FMS-Appendicitis-US"
 authors:
@@ -11,4 +11,4 @@ keywords: [appendicitis, ultrasound, deep learning, structured reporting, refere
 references:
   - type: dataset
     title: "Dataset and supplementary data for this study"
-    doi: "10.6084/m9.figshare.29222042"
+    doi: "10.6084/m9.figshare.35443162"

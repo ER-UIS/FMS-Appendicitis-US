@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.2 (2026-12-20)
+
+Documentation only; no code changes.
+
+- Changed: the dataset was re-released as a new figshare record, https://doi.org/10.6084/m9.figshare.35443162, which replaces the earlier record
+  10.6084/m9.figshare.29222042 (no longer publicly available); README, CITATION.cff, `config/deployed_checkpoints.json`, the demo notebook and `retraining/README.md`
+  point to the new record.
+
 ## 2.1.1 (2026-12-19)
 
 Documentation and data-file changes only; no code changes.
@@ -7,9 +15,9 @@ Documentation and data-file changes only; no code changes.
 - Changed: the weight files of the original ("deployed") run are no longer available (lost after the analyses); README,
   `config/deployed_checkpoints.json` and `notebooks/inference_demo.ipynb` no longer offer them on request. The uncropped frames
   are sealed under hospital policy. The released per-patient predictions on figshare reproduce all statistical results.
-- Changed: patient identifiers in `data/*.xlsx` and `reader_study/manifest.js` replaced by the random study pseudonyms of figshare
-  version 3 (hospital request numbers and original image file names removed); README and `reader_study/README.md` point to the
-  version 3 image archives.
+- Changed: patient identifiers in `data/*.xlsx` and `reader_study/manifest.js` replaced by the random study pseudonyms of the re-released
+  dataset (hospital request numbers and original image file names removed); README and `reader_study/README.md` point to the
+  re-released image archives.
 - Changed: README refers to the revised article title (Journal of Medical Systems); terminology follows the article (original run;
   drafts with ≥4 / ≥6 discrepancies). File and variable names are unchanged.
 

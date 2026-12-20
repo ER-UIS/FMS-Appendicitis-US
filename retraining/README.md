@@ -6,7 +6,7 @@ every epoch is scored on the 184-patient model-selection cohort with the patient
 can be applied within the same run: FMO, ESO, NO, accuracy-based selection (ACC), early stopping on selection-cohort
 accuracy (ESOval, patience 10) and its dynamic-threshold variant (ESOdyn). The selected checkpoints are then run on the
 internal test and external cohorts. The outputs of the published runs are in the figshare record
-(https://doi.org/10.6084/m9.figshare.29222042, `04_retraining_five_seeds`).
+(https://doi.org/10.6084/m9.figshare.35443162, `04_retraining_five_seeds`).
 
 | file | step |
 |---|---|

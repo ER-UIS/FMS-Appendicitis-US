@@ -1,6 +1,6 @@
 {
   "dataset": "Governance and safety evaluation of a human-in-the-loop assistant that drafts appendiceal ultrasound feature reports from routinely stored images: label provenance, feature release, calibration, and physician use — deployed FMO checkpoints (manifest)",
-  "weights_availability": "The nine weight files are no longer available (lost after the analyses); this manifest documents the files that produced the published predictions. Their per-patient predictions are on figshare (https://doi.org/10.6084/m9.figshare.29222042, folder 02_predictions_deployed_run).",
+  "weights_availability": "The nine weight files are no longer available (lost after the analyses); this manifest documents the files that produced the published predictions. Their per-patient predictions are on figshare (https://doi.org/10.6084/m9.figshare.35443162, folder 02_predictions_deployed_run).",
   "code": "https://github.com/ER-UIS/FMS-Appendicitis-US (v2.1.0 or later; notebooks/inference_demo.ipynb)",
   "format": "Keras HDF5 weights-only files (model.save_weights); rebuild the architecture, then load_weights",
   "architecture": "InceptionResNetV2 (ImageNet transfer), include_top=False, pooling='avg', followed by Dense(2, activation='softmax', use_bias=True); layer names input_1 ... conv_7b, global_average_pooling2d, dense",
